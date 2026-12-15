@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#221039">
+<title>Squeeze Sort | Ücretsiz oyna</title>
+<meta name="description" content="Jöleleri kaydır, her rengi kendi çıkışına ulaştır. iPhone ve Android için ücretsiz indir.">
+<meta property="og:title" content="Squeeze Sort • Ücretsiz oyna">
+<meta property="og:description" content="Jöleleri kaydır, her rengi kendi çıkışına ulaştır. App Store ve Google Play’den indir.">
+<meta property="og:image" content="https://volkerius.github.io/squeeze-sort/img/icon.png">
+<meta property="og:url" content="https://volkerius.github.io/squeeze-sort/oyna/">
+<meta property="og:type" content="website">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<script>
+(function(){
+  var page = document.documentElement;
+  var language = new URLSearchParams(location.search).get('lang');
+  page.lang = language === 'tr' || language === 'en' ? language : (/^tr/i.test(navigator.language || 'tr') ? 'tr' : 'en');
+  if (/android/i.test(navigator.userAgent)) page.classList.add('android');
+  if (page.lang === 'en') document.title = 'Squeeze Sort | Play for free';
+})();
+</script>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;background:#221039;-webkit-text-size-adjust:100%}
+html[lang=tr] [lang=en],html[lang=en] [lang=tr]{display:none}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:calc(12px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-left)) calc(16px + env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 25%,#893266 0,transparent 60%),linear-gradient(162deg,#541c65,#230e3a 77%);text-align:center}
+header,main,footer{width:min(100%,390px)}
+header,footer{display:flex;align-items:center;justify-content:space-between}
+header{height:38px;flex-shrink:0}
+header b{font-size:11px;letter-spacing:2px;color:#f8d9ff}
+a{color:inherit;text-decoration:none;touch-action:manipulation}
+a:focus-visible{outline:3px solid #ffd45e;outline-offset:5px}
+.lang{display:grid;place-items:center;min-width:48px;min-height:36px;border:1px solid #ffffff42;border-radius:22px;font-size:13px;font-weight:750}
+main{margin:auto;padding:clamp(12px,3vh,32px) 0 24px}
+.art{position:relative;width:120px;width:clamp(92px,18svh,160px);margin:auto;isolation:isolate}
+.art:after{content:"";position:absolute;z-index:-1;inset:-28%;mask-image:radial-gradient(black,transparent 71%);background:repeating-conic-gradient(from -10deg,#a1f8ff55 0deg 6deg,transparent 6deg 17deg)}
+.art img{display:block;width:100%;height:auto;border-radius:24%;box-shadow:0 12px 29px #00143988,0 0 0 2px #ffa1dbbb;transform:rotate(-5deg)}
+h1{margin:clamp(15px,3vh,25px) 0 7px;font-size:clamp(34px,9.7vw,46px);font-weight:900;letter-spacing:-1.3px;line-height:1.07;text-shadow:0 4px #200a32}
+h1 span{color:#7ff8f2}
+p{margin:0 auto;color:#f1e0ff;line-height:1.4;font-size:16px;max-width:310px;text-wrap:balance}
+.stores{display:flex;flex-direction:column;gap:14px;margin:clamp(17px,3.4vh,29px) auto 0;max-width:338px}
+.store{display:flex;align-items:center;gap:14px;padding:13px 19px;border-radius:18px;min-height:73px;text-align:left;font-weight:800;background:#fff;color:#091b3b;box-shadow:0 5px #d7abf5,0 9px 22px #020b2c55}
+.store:active{transform:translateY(3px);box-shadow:0 2px #d7abf5}
+.store svg{width:32px;height:34px;flex:none}
+.store strong{font-size:22px;letter-spacing:-.65px;display:block;line-height:1.06}
+.store small{display:block;color:#465a7c;line-height:1.4;font-size:12px;font-weight:650;margin-top:3px}
+.store:after{content:"";display:block;margin-left:auto;width:9px;height:9px;transform:rotate(45deg);border-top:3px solid #254273;border-right:3px solid #254273}
+.details{margin:22px auto 0;font-size:12px;color:#e9bef9}
+footer{justify-content:center;gap:24px;color:#f1ddff;font-size:13px}
+footer a{padding:10px}
+@media(max-height:620px){.art{width:80px}main{padding:8px 0}.store{min-height:62px;padding:10px 17px}h1{font-size:34px;margin-top:13px}.details{margin-top:15px}.stores{margin-top:14px}p{font-size:14px}body{padding-top:6px;padding-bottom:6px}}
+</style>
+</head>
+<body>
+<header><b>OĞUZHAN AYGÜN</b><a lang="en" class="lang" href="?lang=tr" aria-label="Türkçe">TR</a><a lang="tr" class="lang" href="?lang=en" aria-label="English">EN</a></header>
+<main>
+<div class="art"><img src="../img/icon.png" width="1024" height="1024" alt=""></div>
+<h1>Squeeze <span>Sort</span></h1>
+<p lang="tr">Jöleleri kaydır, her rengi kendi çıkışına ulaştır.</p>
+<p lang="en">Slide the jellies and guide each color to its matching exit.</p>
+<nav class="stores" aria-label="İndir / Download">
+<a class="store" id="ios" href="https://apps.apple.com/app/id6827626020">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.26 3.51 7.62 9.05 7.34c1.35.07 2.29.75 3.08.81 1.18-.24 2.3-.94 3.56-.85 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.06zM12.03 7.28C11.88 5.05 13.69 3.21 15.77 3c.29 2.58-2.34 4.5-3.74 4.28z"/></svg>
+<span><strong>App Store</strong><small lang="tr">iPhone için ücretsiz indir</small><small lang="en">Free for iPhone</small></span>
+</a>
+<a class="store" id="android" href="https://play.google.com/store/apps/details?id=com.oguzhanaygun.squeezesort">
+<svg aria-hidden="true" viewBox="0 0 32 36"><path fill="#4285f4" d="M2 2Q1 3 1 5v26q0 2 1 3l16-16Z"/><path fill="#34a853" d="M2 2q1-1 3 0l18 10-6 6Z"/><path fill="#ea4335" d="M2 34q1 1 3 0l18-10-6-6Z"/><path fill="#fbbc04" d="m17 18 6-6 7 4q3 2 0 4l-7 4Z"/></svg>
+<span><strong>Google Play</strong><small lang="tr">Android için ücretsiz indir</small><small lang="en">Free for Android</small></span>
+</a>
+</nav>
+<script>
+if(document.documentElement.classList.contains('android'))document.querySelector('.stores').prepend(document.getElementById('android'));
+</script>
+<p class="details" lang="tr">Reklam ve uygulama içi satın alımlar içerir.</p>
+<p class="details" lang="en">Contains ads and in-app purchases.</p>
+</main>
+<footer><a href="../support.html"><span lang="tr">Destek</span><span lang="en">Support</span></a><a href="../privacy.html"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a></footer>
+</body></html>
